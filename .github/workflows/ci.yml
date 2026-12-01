@@ -41,7 +41,7 @@ jobs:
         run: npm run test:coverage --workspace backend
       - name: Guardar reporte de cobertura
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: cobertura-backend
           path: backend/coverage/
@@ -102,7 +102,7 @@ jobs:
         run: npm run test:e2e
       - name: Guardar reporte E2E
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: reporte-e2e
           path: playwright-report/
